@@ -38,7 +38,6 @@
 <img src="https://skillicons.dev/icons?i=java,nodejs,express,js,html,css,python,cpp,mysql,ejs,mongodb,react,firebase,git,vscode,linux,postman&perline=9"/>
 </p>
 
-
 ## 📊 GitHub Dashboard
 <div align="center"> 
   <img src="https://github-readme-stats-fast.vercel.app/api?username=KunalP22-me&show_icons=true&theme=dark&hide_border=true&title_color=FFA500&icon_color=FF6D00&text_color=FFFFFF" height="150"/>
@@ -53,7 +52,6 @@
     alt="Kunal's Contribution Graph"
   />
 </p>
-
 
 ## 🏅 GitHub Achievements
 <p align="center">
