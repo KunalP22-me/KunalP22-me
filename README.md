@@ -8,7 +8,6 @@
   />
 </p>
 
-
 ## 🚀 Developer Dashboard
 | <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> **Currently Working On** | <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> **Collaboration** |
 |---|---|
@@ -24,7 +23,6 @@
 
 
 ## 🌐 Connect With Me
-
 <p align="center">
 <a href="https://www.linkedin.com/in/kunalp22"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://leetcode.com/u/KunalP22/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
@@ -59,6 +57,7 @@
 <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="95"/>
 <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="95"/>
 </p>
+
 
 <!-- <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=KunalP22-me&theme=dark&hide_border=true&ring=FF6D00&fire=FF4500&currStreakLabel=FFA500&sideLabels=FFA500&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF"/>
