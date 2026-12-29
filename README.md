@@ -8,6 +8,7 @@
   />
 </p>
 
+
 ## 🚀 Developer Dashboard
 | <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> **Currently Working On** | <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> **Collaboration** |
 |---|---|
@@ -37,11 +38,13 @@
 </p>
 
 
+
 ## 📊 GitHub Dashboard
 <div align="center"> 
   <img src="https://github-readme-stats-fast.vercel.app/api?username=KunalP22-me&show_icons=true&theme=dark&hide_border=true&title_color=FFA500&icon_color=FF6D00&text_color=FFFFFF" height="150"/>
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KunalP22-me&layout=compact&theme=dark&hide_border=true&title_color=FFA500&text_color=FFFFFF" height="150"/>
 </div>
+
 
 
 ## 📈 GitHub Contribution Graph
@@ -54,12 +57,14 @@
 </p>
 
 
+
 ## 🏅 GitHub Achievements
 <p align="center">
 <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="95"/>
 <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="95"/>
 <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="95"/>
 </p>
+
 
 
 <!-- <p align="center">
